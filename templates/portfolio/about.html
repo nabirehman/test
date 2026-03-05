@@ -1,0 +1,123 @@
+{% extends "portfolio/layout.html" %}
+
+{% block title %}About Nabi Rahman{% endblock %}
+
+{% block content %}
+<div class="container">
+    <h1 class="text-center fade-in" style="margin: 2rem 0;">About Me</h1>
+    
+    <div class="about-grid" style="display: grid; grid-template-columns: 1fr 2fr; gap: 2rem; margin: 2rem 0;">
+        <!-- Profile Image -->
+        <div class="about-image slide-left">
+            <!-- 🔹 Place your profile image here -->
+            <img src="{{ url_for('static', filename='images/portfolio/profile.png') }}" 
+                 alt="Nabi Rahman" style="width: 100%; border-radius: 10px; box-shadow: var(--shadow);">
+        </div>
+        
+        <!-- Personal Details -->
+        <div class="about-details slide-right">
+            <h2>Personal Information</h2>
+            <table style="width: 100%; border-collapse: collapse; margin-top: 1rem;">
+                <tr>
+                    <td style="padding: 10px; font-weight: bold; border-bottom: 1px solid #ddd;">Name:</td>
+                    <td style="padding: 10px; border-bottom: 1px solid #ddd;">Nabi Rahman</td>
+                </tr>
+                <tr>
+                    <td style="padding: 10px; font-weight: bold; border-bottom: 1px solid #ddd;">Registration No:</td>
+                    <td style="padding: 10px; border-bottom: 1px solid #ddd;">SU-23-01-002-050</td>
+                </tr>
+                <tr>
+                    <td style="padding: 10px; font-weight: bold; border-bottom: 1px solid #ddd;">Program:</td>
+                    <td style="padding: 10px; border-bottom: 1px solid #ddd;">BS Software Engineering</td>
+                </tr>
+                <tr>
+                    <td style="padding: 10px; font-weight: bold; border-bottom: 1px solid #ddd;">Semester:</td>
+                    <td style="padding: 10px; border-bottom: 1px solid #ddd;">5th Semester</td>
+                </tr>
+                <tr>
+                    <td style="padding: 10px; font-weight: bold; border-bottom: 1px solid #ddd;">University:</td>
+                    <td style="padding: 10px; border-bottom: 1px solid #ddd;">[Your University Name]</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+    
+    <!-- Skills Section -->
+    <div class="skills-section slide-bottom" style="margin-top: 3rem;">
+        <h2 class="text-center">My Skills</h2>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; margin-top: 2rem;">
+            <div class="skill-card" style="background: var(--light-color); padding: 1.5rem; border-radius: 8px;">
+                <h3 style="margin-bottom: 0.5rem;">Python</h3>
+                <div style="background: #ddd; height: 10px; border-radius: 5px; overflow: hidden;">
+                    <div style="width: 80%; background: var(--primary-color); height: 10px;"></div>
+                </div>
+                <p style="margin-top: 0.5rem; text-align: right;">80%</p>
+            </div>
+            
+            <div class="skill-card" style="background: var(--light-color); padding: 1.5rem; border-radius: 8px;">
+                <h3 style="margin-bottom: 0.5rem;">Flask</h3>
+                <div style="background: #ddd; height: 10px; border-radius: 5px; overflow: hidden;">
+                    <div style="width: 70%; background: var(--primary-color); height: 10px;"></div>
+                </div>
+                <p style="margin-top: 0.5rem; text-align: right;">70%</p>
+            </div>
+            
+            <div class="skill-card" style="background: var(--light-color); padding: 1.5rem; border-radius: 8px;">
+                <h3 style="margin-bottom: 0.5rem;">HTML/CSS</h3>
+                <div style="background: #ddd; height: 10px; border-radius: 5px; overflow: hidden;">
+                    <div style="width: 85%; background: var(--primary-color); height: 10px;"></div>
+                </div>
+                <p style="margin-top: 0.5rem; text-align: right;">85%</p>
+            </div>
+            
+            <div class="skill-card" style="background: var(--light-color); padding: 1.5rem; border-radius: 8px;">
+                <h3 style="margin-bottom: 0.5rem;">JavaScript</h3>
+                <div style="background: #ddd; height: 10px; border-radius: 5px; overflow: hidden;">
+                    <div style="width: 60%; background: var(--primary-color); height: 10px;"></div>
+                </div>
+                <p style="margin-top: 0.5rem; text-align: right;">60%</p>
+            </div>
+            
+            <div class="skill-card" style="background: var(--light-color); padding: 1.5rem; border-radius: 8px;">
+                <h3 style="margin-bottom: 0.5rem;">SQLite</h3>
+                <div style="background: #ddd; height: 10px; border-radius: 5px; overflow: hidden;">
+                    <div style="width: 65%; background: var(--primary-color); height: 10px;"></div>
+                </div>
+                <p style="margin-top: 0.5rem; text-align: right;">65%</p>
+            </div>
+            
+            <div class="skill-card" style="background: var(--light-color); padding: 1.5rem; border-radius: 8px;">
+                <h3 style="margin-bottom: 0.5rem;">C++</h3>
+                <div style="background: #ddd; height: 10px; border-radius: 5px; overflow: hidden;">
+                    <div style="width: 75%; background: var(--primary-color); height: 10px;"></div>
+                </div>
+                <p style="margin-top: 0.5rem; text-align: right;">75%</p>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Education -->
+    <div class="education-section slide-bottom" style="margin-top: 3rem;">
+        <h2 class="text-center">Education</h2>
+        <div style="background: var(--light-color); padding: 2rem; border-radius: 8px; margin-top: 1rem;">
+            <h3 style="color: var(--primary-color);">BS Software Engineering</h3>
+            <p><strong>Institution:</strong> [Your University Name]</p>
+            <p><strong>Duration:</strong> 2022 - Present</p>
+            <p><strong>Current Semester:</strong> 5th</p>
+            <p><strong>Relevant Courses:</strong> Web Development, Database Systems, Object Oriented Programming, Data Structures</p>
+        </div>
+    </div>
+    
+    <!-- Interests -->
+    <div class="interests-section slide-bottom" style="margin-top: 3rem; margin-bottom: 3rem;">
+        <h2 class="text-center">Interests</h2>
+        <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; margin-top: 1rem;">
+            <span style="background: var(--primary-color); color: white; padding: 0.5rem 1rem; border-radius: 20px;">Web Development</span>
+            <span style="background: var(--primary-color); color: white; padding: 0.5rem 1rem; border-radius: 20px;">Mobile Apps</span>
+            <span style="background: var(--primary-color); color: white; padding: 0.5rem 1rem; border-radius: 20px;">Database Design</span>
+            <span style="background: var(--primary-color); color: white; padding: 0.5rem 1rem; border-radius: 20px;">UI/UX Design</span>
+            <span style="background: var(--primary-color); color: white; padding: 0.5rem 1rem; border-radius: 20px;">Problem Solving</span>
+        </div>
+    </div>
+</div>
+{% endblock %}

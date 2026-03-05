@@ -1,0 +1,51 @@
+{% extends "school/base.html" %}
+
+{% block title %}Login - City School{% endblock %}
+
+{% block content %}
+<div class="container">
+    <div class="form-container fade-in">
+        <h2 class="text-center" style="margin-bottom: 2rem;">School Login</h2>
+        
+        {% if error %}
+        <div class="error">{{ error }}</div>
+        {% endif %}
+        
+        <form method="POST" action="{{ url_for('school_login') }}">
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required placeholder="Enter your email">
+            </div>
+            
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" required placeholder="Enter your password">
+            </div>
+            
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Login</button>
+        </form>
+        
+        <p class="text-center" style="margin-top: 1rem;">
+            <a href="#" style="color: var(--primary-color);">Forgot Password?</a>
+        </p>
+        
+        <hr style="margin: 2rem 0;">
+        
+        <div style="text-align: center;">
+            <h4>Login for:</h4>
+            <div style="display: flex; gap: 1rem; justify-content: center; margin-top: 1rem;">
+                <span style="background: var(--light-color); padding: 0.5rem 1rem; border-radius: 20px;">Teachers</span>
+                <span style="background: var(--light-color); padding: 0.5rem 1rem; border-radius: 20px;">Students</span>
+                <span style="background: var(--light-color); padding: 0.5rem 1rem; border-radius: 20px;">Parents</span>
+            </div>
+        </div>
+        
+        <!-- Demo Credentials -->
+        <div style="margin-top: 2rem; padding: 1.5rem; background: var(--light-color); border-radius: 8px;">
+            <h4 style="margin-bottom: 0.5rem;">📝 Demo Credentials</h4>
+            <p><strong>Email:</strong> teacher@cityschool.edu</p>
+            <p><strong>Password:</strong> any password works for demo</p>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,45 @@
+{% extends "portfolio/layout.html" %}
+
+{% block title %}Login - Nabi Rahman{% endblock %}
+
+{% block content %}
+<div class="container">
+    <div class="form-container fade-in">
+        <h2 class="text-center" style="margin-bottom: 2rem;">Login to Your Account</h2>
+        
+        {% if error %}
+        <div class="error">{{ error }}</div>
+        {% endif %}
+        
+        {% if message %}
+        <div class="success">{{ message }}</div>
+        {% endif %}
+        
+        <form method="POST" action="{{ url_for('login') }}">
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" required placeholder="Enter your email">
+            </div>
+            
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" required placeholder="Enter your password">
+            </div>
+            
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Login</button>
+        </form>
+        
+        <p class="text-center" style="margin-top: 1.5rem;">
+            Don't have an account? <a href="{{ url_for('register') }}" style="color: var(--primary-color);">Register here</a>
+        </p>
+        
+        <!-- Demo Credentials -->
+        <div style="margin-top: 2rem; padding: 1.5rem; background: var(--light-color); border-radius: var(--border-radius);">
+            <h4 style="margin-bottom: 0.5rem;">📝 Demo Credentials</h4>
+            <p><strong>Email:</strong> test@example.com</p>
+            <p><strong>Password:</strong> password123</p>
+            <p style="font-size: 0.9rem; margin-top: 0.5rem;">Use these to test the login functionality</p>
+        </div>
+    </div>
+</div>
+{% endblock %}

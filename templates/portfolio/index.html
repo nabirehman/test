@@ -1,0 +1,94 @@
+{% extends "portfolio/layout.html" %}
+
+{% block title %}Nabi Rahman - Home{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero">
+    <div class="container hero-content">
+        <!-- 🔹 Place your profile image here: static/images/portfolio/profile.jpg -->
+        <img src="{{ url_for('static', filename='images/portfolio/profile.png') }}" 
+             alt="Nabi Rahman" class="profile-img fade-in" 
+             style="width: 150px; height: 150px; border-radius: 50%; margin-bottom: 1rem; border: 3px solid white;">
+        
+        <h1 class="fade-in">Nabi Rahman</h1>
+        <p class="slide-bottom">Software Engineering Student | 5th Semester</p>
+        <p class="slide-bottom">Registration: SU-23-01-002-050</p>
+        
+        <div class="hero-buttons slide-bottom" style="margin-top: 2rem;">
+            <a href="{{ url_for('projects') }}" class="btn btn-primary">View My Projects</a>
+            <a href="{{ url_for('contact') }}" class="btn btn-outline" style="margin-left: 1rem;">Contact Me</a>
+        </div>
+    </div>
+</section>
+
+<!-- Brief Introduction -->
+<section class="container">
+    <div class="about-preview slide-left" style="text-align: center; max-width: 800px; margin: 3rem auto;">
+        <h2>Hello, I'm Nabi 👋</h2>
+        <p style="font-size: 1.2rem; margin-top: 1rem;">I'm a passionate software engineering student in my 5th semester. I love building web applications and solving problems through code. Currently learning full-stack development with Python Flask and exploring new technologies.</p>
+    </div>
+</section>
+
+<!-- Featured Projects Preview -->
+<section class="container">
+    <h2 class="text-center slide-right">Featured Projects</h2>
+    <div class="projects-grid">
+        <div class="project-card slide-bottom">
+            <div class="project-image">
+                <!-- 🔹 Place project image here -->
+                <img src="{{ url_for('static', filename='images/portfolio/project1.png') }}" alt="Project 1">
+            </div>
+            <div class="project-info">
+                <h3>Portfolio Website</h3>
+                <p>My personal portfolio built with Flask</p>
+                <div class="project-tech">
+                    <span class="tech-tag">Flask</span>
+                    <span class="tech-tag">SQLite</span>
+                    <span class="tech-tag">HTML/CSS</span>
+                </div>
+                <a href="#" class="btn btn-primary">View Project</a>
+            </div>
+        </div>
+        
+        <div class="project-card slide-bottom">
+            <div class="project-image">
+                <!-- 🔹 Place project image here -->
+                <img src="{{ url_for('static', filename='images/portfolio/project2.png') }}" alt="Project 2">
+            </div>
+            <div class="project-info">
+                <h3>Calculator App</h3>
+                <p>Simple calculator using JavaScript</p>
+                <div class="project-tech">
+                    <span class="tech-tag">HTML</span>
+                    <span class="tech-tag">CSS</span>
+                    <span class="tech-tag">JS</span>
+                </div>
+                <a href="#" class="btn btn-primary">View Project</a>
+            </div>
+        </div>
+        
+        <div class="project-card special-project slide-bottom">
+            <div class="special-badge">🌟 Main Project</div>
+            <div class="project-image">
+                <!-- 🔹 Place school project image here -->
+                <img src="{{ url_for('static', filename='images/portfolio/school-project.png') }}" alt="School Management System">
+            </div>
+            <div class="project-info">
+                <h3>School Management System</h3>
+                <p>Complete school management system with database</p>
+                <div class="project-tech">
+                    <span class="tech-tag">Flask</span>
+                    <span class="tech-tag">SQLite</span>
+                    <span class="tech-tag">Full Stack</span>
+                </div>
+                <a href="{{ url_for('school_home') }}" class="btn btn-success">Visit School Website →</a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="text-center" style="margin: 2rem 0;">
+        <a href="{{ url_for('projects') }}" class="btn btn-primary">See All Projects</a>
+    </div>
+</section>
+{% endblock %}

@@ -1,0 +1,105 @@
+{% extends "layout.html" %}
+
+{% block title %}My Projects - Nabi Rahman{% endblock %}
+
+{% block content %}
+<div class="container">
+    <h1 class="text-center fade-in">My Projects</h1>
+    <p class="text-center slide-bottom">Here are some of the projects I've worked on</p>
+    
+    <div class="projects-grid">
+        <!-- Regular Project 1 -->
+        <div class="project-card slide-bottom">
+            <div class="project-image">
+                <!-- 🔹 Place project image here -->
+                <img src="{{ url_for('static', filename='images/portfolio/project1.jpg') }}" alt="Project 1">
+            </div>
+            <div class="project-info">
+                <h3>Portfolio Website</h3>
+                <p>A personal portfolio website to showcase my skills and projects. Built with Flask and SQLite.</p>
+                <div class="project-tech">
+                    <span class="tech-tag">Flask</span>
+                    <span class="tech-tag">SQLite</span>
+                    <span class="tech-tag">HTML/CSS</span>
+                </div>
+                <a href="#" class="btn btn-primary">View Code</a>
+            </div>
+        </div>
+        
+        <!-- Regular Project 2 -->
+        <div class="project-card slide-bottom">
+            <div class="project-image">
+                <!-- 🔹 Place project image here -->
+                <img src="{{ url_for('static', filename='images/portfolio/project2.jpg') }}" alt="Project 2">
+            </div>
+            <div class="project-info">
+                <h3>Calculator App</h3>
+                <p>A simple but functional calculator built with HTML, CSS, and JavaScript.</p>
+                <div class="project-tech">
+                    <span class="tech-tag">HTML</span>
+                    <span class="tech-tag">CSS</span>
+                    <span class="tech-tag">JavaScript</span>
+                </div>
+                <a href="#" class="btn btn-primary">Live Demo</a>
+            </div>
+        </div>
+        
+        <!-- Regular Project 3 -->
+        <div class="project-card slide-bottom">
+            <div class="project-image">
+                <!-- 🔹 Place project image here -->
+                <img src="{{ url_for('static', filename='images/portfolio/project3.jpg') }}" alt="Project 3">
+            </div>
+            <div class="project-info">
+                <h3>To-Do List App</h3>
+                <p>A task management application with local storage functionality.</p>
+                <div class="project-tech">
+                    <span class="tech-tag">HTML</span>
+                    <span class="tech-tag">CSS</span>
+                    <span class="tech-tag">JS</span>
+                </div>
+                <a href="#" class="btn btn-primary">View Project</a>
+            </div>
+        </div>
+        
+        <!-- SPECIAL PROJECT - School Management System -->
+        <div class="project-card special-project slide-bottom">
+            <div class="special-badge">🌟 Main Project</div>
+            <div class="project-image">
+                <!-- 🔹 Place school project image here -->
+                <img src="{{ url_for('static', filename='images/portfolio/school-project.jpg') }}" alt="School Management System">
+            </div>
+            <div class="project-info">
+                <h3>School Management System</h3>
+                <p>A complete school management system with multiple pages, database integration, and user authentication. This is my major project!</p>
+                <div class="project-tech">
+                    <span class="tech-tag">Flask</span>
+                    <span class="tech-tag">SQLite</span>
+                    <span class="tech-tag">HTML/CSS</span>
+                    <span class="tech-tag">JavaScript</span>
+                </div>
+                <!-- IMPORTANT: This button links to the School Management System -->
+                <a href="{{ url_for('school_home') }}" class="btn btn-primary" style="background: #28a745;">Visit School Website →</a>
+            </div>
+        </div>
+        
+        <!-- Regular Project 4 -->
+        <div class="project-card slide-bottom">
+            <div class="project-image">
+                <!-- 🔹 Place project image here -->
+                <img src="{{ url_for('static', filename='images/portfolio/project4.jpg') }}" alt="Project 4">
+            </div>
+            <div class="project-info">
+                <h3>Weather App</h3>
+                <p>Weather application using API to show current weather data.</p>
+                <div class="project-tech">
+                    <span class="tech-tag">API</span>
+                    <span class="tech-tag">JavaScript</span>
+                    <span class="tech-tag">CSS</span>
+                </div>
+                <a href="#" class="btn btn-primary">View Project</a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

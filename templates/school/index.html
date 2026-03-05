@@ -1,0 +1,129 @@
+{% extends "school/base.html" %}
+
+{% block title %}Welcome to City School{% endblock %}
+
+{% block content %}
+<!-- School Hero Section -->
+<section class="school-hero">
+    <div class="container">
+        <!-- 🔹 Place school logo here: static/images/school/logo.jpg -->
+        <img src="{{ url_for('static', filename='images/school/logo.jpg') }}" 
+             alt="School Logo" 
+             style="width: 120px; height: 120px; border-radius: 50%; margin-bottom: 1rem; border: 3px solid white;"
+             onerror="this.src='https://via.placeholder.com/120?text=Logo'">
+        
+        <h1 class="fade-in">Welcome to City School</h1>
+        <p class="slide-bottom" style="font-size: 1.5rem;">Empowering Young Minds Since 1995</p>
+        <p class="slide-bottom" style="font-size: 1.2rem; opacity: 0.9;">Quality Education for a Bright Future</p>
+        
+        <div style="margin-top: 2rem;">
+            <a href="{{ url_for('school_about') }}" class="btn btn-primary">About Us</a>
+            <a href="{{ url_for('school_contact') }}" class="btn btn-outline" style="margin-left: 1rem;">Contact Us</a>
+        </div>
+    </div>
+</section>
+
+<!-- Mission Statement -->
+<section class="container" style="text-align: center; padding: 3rem 0;">
+    <h2 class="slide-left">Our Mission</h2>
+    <p style="max-width: 800px; margin: 1rem auto; font-size: 1.2rem;">To provide quality education that nurtures creativity, critical thinking, and character development in students, preparing them for the challenges of tomorrow.</p>
+</section>
+
+<!-- Features -->
+<section class="container">
+    <h2 class="text-center slide-right">Why Choose Us?</h2>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin-top: 2rem;">
+        <div class="feature-card slide-bottom">
+            <!-- 🔹 Place teachers image here -->
+            <img src="{{ url_for('static', filename='images/school/teachers.jpg') }}" 
+                 alt="Teachers"
+                 onerror="this.src='https://via.placeholder.com/80?text=Teachers'">
+            <h3>Expert Teachers</h3>
+            <p>Qualified and experienced teaching staff dedicated to student success</p>
+        </div>
+        
+        <div class="feature-card slide-bottom">
+            <!-- 🔹 Place lab image here -->
+            <img src="{{ url_for('static', filename='images/school/lab.jpg') }}" 
+                 alt="Labs"
+                 onerror="this.src='https://via.placeholder.com/80?text=Labs'">
+            <h3>Modern Labs</h3>
+            <p>Well-equipped science and computer labs for practical learning</p>
+        </div>
+        
+        <div class="feature-card slide-bottom">
+            <!-- 🔹 Place library image here -->
+            <img src="{{ url_for('static', filename='images/school/library.jpg') }}" 
+                 alt="Library"
+                 onerror="this.src='https://via.placeholder.com/80?text=Library'">
+            <h3>Rich Library</h3>
+            <p>Extensive collection of books, journals, and digital resources</p>
+        </div>
+        
+        <div class="feature-card slide-bottom">
+            <!-- 🔹 Place sports image here -->
+            <img src="{{ url_for('static', filename='images/school/sports.jpg') }}" 
+                 alt="Sports"
+                 onerror="this.src='https://via.placeholder.com/80?text=Sports'">
+            <h3>Sports Facilities</h3>
+            <p>Ground for cricket, football, basketball, and indoor games</p>
+        </div>
+    </div>
+</section>
+
+<!-- Quick Stats -->
+<section style="background: var(--light-color); padding: 3rem 0; margin-top: 3rem;">
+    <div class="container">
+        <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; text-align: center;">
+            <div>
+                <h2 style="font-size: 3rem; color: var(--primary-color);">25+</h2>
+                <p>Years of Excellence</p>
+            </div>
+            <div>
+                <h2 style="font-size: 3rem; color: var(--primary-color);">1000+</h2>
+                <p>Students</p>
+            </div>
+            <div>
+                <h2 style="font-size: 3rem; color: var(--primary-color);">50+</h2>
+                <p>Qualified Teachers</p>
+            </div>
+            <div>
+                <h2 style="font-size: 3rem; color: var(--primary-color);">15+</h2>
+                <p>Sports & Activities</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Quick Links -->
+<section class="container" style="margin: 3rem auto;">
+    <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem;">
+        <a href="{{ url_for('school_about') }}" class="btn btn-primary" style="text-align: center;">📖 About School</a>
+        <a href="{{ url_for('school_services') }}" class="btn btn-primary" style="text-align: center;">📚 Academics</a>
+        <a href="{{ url_for('school_facilities') }}" class="btn btn-primary" style="text-align: center;">🏛️ Facilities</a>
+        <a href="{{ url_for('school_contact') }}" class="btn btn-primary" style="text-align: center;">📞 Contact</a>
+    </div>
+</section>
+
+<!-- Upcoming Events -->
+<section class="container" style="margin: 3rem auto;">
+    <h2 class="text-center">Upcoming Events</h2>
+    <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 2rem;">
+        <div style="background: white; padding: 1.5rem; border-radius: 8px; box-shadow: var(--shadow);">
+            <h3 style="color: var(--primary-color);">Annual Sports Day</h3>
+            <p><strong>Date:</strong> March 15, 2024</p>
+            <p>Inter-school sports competition</p>
+        </div>
+        <div style="background: white; padding: 1.5rem; border-radius: 8px; box-shadow: var(--shadow);">
+            <h3 style="color: var(--primary-color);">Parent-Teacher Meeting</h3>
+            <p><strong>Date:</strong> March 20, 2024</p>
+            <p>Discuss student progress</p>
+        </div>
+        <div style="background: white; padding: 1.5rem; border-radius: 8px; box-shadow: var(--shadow);">
+            <h3 style="color: var(--primary-color);">Science Exhibition</h3>
+            <p><strong>Date:</strong> April 5, 2024</p>
+            <p>Showcase student projects</p>
+        </div>
+    </div>
+</section>
+{% endblock %}

@@ -1,0 +1,171 @@
+{% extends "school/base.html" %}
+
+{% block title %}Facilities - City School{% endblock %}
+
+{% block content %}
+<div class="container">
+    <h1 class="text-center fade-in" style="margin: 2rem 0;">Our Facilities</h1>
+    
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+        <!-- Science Lab -->
+        <div class="project-card slide-bottom">
+            <div class="project-image">
+                <!-- 🔹 Place lab image here -->
+                <img src="{{ url_for('static', filename='images/school/science-lab.jpg') }}" 
+                     alt="Science Lab"
+                     onerror="this.src='https://via.placeholder.com/300x200?text=Science+Lab'">
+            </div>
+            <div class="project-info">
+                <h3>Science Laboratory</h3>
+                <p>Fully equipped Physics, Chemistry, and Biology labs with modern equipment for practical learning.</p>
+                <div class="project-tech">
+                    <span class="tech-tag">Physics</span>
+                    <span class="tech-tag">Chemistry</span>
+                    <span class="tech-tag">Biology</span>
+                </div>
+                <p><strong>Capacity:</strong> 30 students per session</p>
+            </div>
+        </div>
+        
+        <!-- Computer Lab -->
+        <div class="project-card slide-bottom">
+            <div class="project-image">
+                <!-- 🔹 Place computer lab image here -->
+                <img src="{{ url_for('static', filename='images/school/computer-lab.jpg') }}" 
+                     alt="Computer Lab"
+                     onerror="this.src='https://via.placeholder.com/300x200?text=Computer+Lab'">
+            </div>
+            <div class="project-info">
+                <h3>Computer Laboratory</h3>
+                <p>2 modern computer labs with 50+ workstations, high-speed internet, and latest software.</p>
+                <div class="project-tech">
+                    <span class="tech-tag">Programming</span>
+                    <span class="tech-tag">Web Design</span>
+                    <span class="tech-tag">MS Office</span>
+                </div>
+                <p><strong>Capacity:</strong> 40 students per session</p>
+            </div>
+        </div>
+        
+        <!-- Library -->
+        <div class="project-card slide-bottom">
+            <div class="project-image">
+                <!-- 🔹 Place library image here -->
+                <img src="{{ url_for('static', filename='images/school/library.jpg') }}" 
+                     alt="Library"
+                     onerror="this.src='https://via.placeholder.com/300x200?text=Library'">
+            </div>
+            <div class="project-info">
+                <h3>Central Library</h3>
+                <p>Extensive collection of 10,000+ books, reference materials, and digital resources.</p>
+                <div class="project-tech">
+                    <span class="tech-tag">Books</span>
+                    <span class="tech-tag">E-Resources</span>
+                    <span class="tech-tag">Journals</span>
+                </div>
+                <p><strong>Seating:</strong> 100 students</p>
+            </div>
+        </div>
+        
+        <!-- Sports Ground -->
+        <div class="project-card slide-bottom">
+            <div class="project-image">
+                <!-- 🔹 Place sports ground image here -->
+                <img src="{{ url_for('static', filename='images/school/sports-ground.jpg') }}" 
+                     alt="Sports Ground"
+                     onerror="this.src='https://via.placeholder.com/300x200?text=Sports+Ground'">
+            </div>
+            <div class="project-info">
+                <h3>Sports Ground</h3>
+                <p>Large playground for cricket, football, athletics, and other outdoor sports.</p>
+                <div class="project-tech">
+                    <span class="tech-tag">Cricket</span>
+                    <span class="tech-tag">Football</span>
+                    <span class="tech-tag">Athletics</span>
+                </div>
+                <p><strong>Area:</strong> 2 acres</p>
+            </div>
+        </div>
+        
+        <!-- Indoor Sports Complex -->
+        <div class="project-card slide-bottom">
+            <div class="project-image">
+                <!-- 🔹 Place indoor sports image here -->
+                <img src="{{ url_for('static', filename='images/school/indoor-sports.jpg') }}" 
+                     alt="Indoor Sports"
+                     onerror="this.src='https://via.placeholder.com/300x200?text=Indoor+Sports'">
+            </div>
+            <div class="project-info">
+                <h3>Indoor Sports Complex</h3>
+                <p>Facilities for badminton, table tennis, basketball, and indoor games.</p>
+                <div class="project-tech">
+                    <span class="tech-tag">Badminton</span>
+                    <span class="tech-tag">Table Tennis</span>
+                    <span class="tech-tag">Basketball</span>
+                </div>
+                <p><strong>Area:</strong> 10,000 sq ft</p>
+            </div>
+        </div>
+        
+        <!-- Transport -->
+        <div class="project-card slide-bottom">
+            <div class="project-image">
+                <!-- 🔹 Place transport image here -->
+                <img src="{{ url_for('static', filename='images/school/transport.jpg') }}" 
+                     alt="School Transport"
+                     onerror="this.src='https://via.placeholder.com/300x200?text=Transport'">
+            </div>
+            <div class="project-info">
+                <h3>School Transport</h3>
+                <p>Fleet of 10 buses covering all major routes in the city with GPS tracking.</p>
+                <div class="project-tech">
+                    <span class="tech-tag">GPS Tracked</span>
+                    <span class="tech-tag">AC Buses</span>
+                    <span class="tech-tag">Female Attendant</span>
+                </div>
+                <p><strong>Routes:</strong> 10+ routes</p>
+            </div>
+        </div>
+        
+        <!-- Cafeteria -->
+        <div class="project-card slide-bottom">
+            <div class="project-image">
+                <!-- 🔹 Place cafeteria image here -->
+                <img src="{{ url_for('static', filename='images/school/cafeteria.jpg') }}" 
+                     alt="Cafeteria"
+                     onerror="this.src='https://via.placeholder.com/300x200?text=Cafeteria'">
+            </div>
+            <div class="project-info">
+                <h3>School Cafeteria</h3>
+                <p>Hygienic and nutritious food options available for students and staff.</p>
+                <div class="project-tech">
+                    <span class="tech-tag">Hygienic</span>
+                    <span class="tech-tag">Affordable</span>
+                    <span class="tech-tag">Variety</span>
+                </div>
+                <p><strong>Seating:</strong> 200 students</p>
+            </div>
+        </div>
+        
+        <!-- Hostel -->
+        <div class="project-card slide-bottom">
+            <div class="project-image">
+                <!-- 🔹 Place hostel image here -->
+                <img src="{{ url_for('static', filename='images/school/hostel.jpg') }}" 
+                     alt="Hostel"
+                     onerror="this.src='https://via.placeholder.com/300x200?text=Hostel'">
+            </div>
+            <div class="project-info">
+                <h3>Boys & Girls Hostel</h3>
+                <p>Separate hostel facilities for boys and girls with all modern amenities.</p>
+                <div class="project-tech">
+                    <span class="tech-tag">AC Rooms</span>
+                    <span class="tech-tag">WiFi</span>
+                    <span class="tech-tag">Mess</span>
+                </div>
+                <p><strong>Capacity:</strong> 200 students</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,122 @@
+{% extends "school/base.html" %}
+
+{% block title %}Gallery - City School{% endblock %}
+
+{% block content %}
+<div class="container">
+    <h1 class="text-center fade-in" style="margin: 2rem 0;">School Gallery</h1>
+    
+    <!-- Gallery Categories -->
+    <div style="text-align: center; margin-bottom: 2rem;">
+        <button class="btn btn-primary" onclick="filterGallery('all')">All</button>
+        <button class="btn btn-outline" onclick="filterGallery('events')">Events</button>
+        <button class="btn btn-outline" onclick="filterGallery('sports')">Sports</button>
+        <button class="btn btn-outline" onclick="filterGallery('classes')">Classes</button>
+        <button class="btn btn-outline" onclick="filterGallery('facilities')">Facilities</button>
+    </div>
+    
+    <div class="gallery-grid" id="gallery-grid">
+        <!-- Event Images -->
+        <div class="gallery-item" data-category="events">
+            <!-- 🔹 Place event image here -->
+            <img src="{{ url_for('static', filename='images/school/event1.jpg') }}" 
+                 alt="School Event"
+                 onerror="this.src='https://via.placeholder.com/400x300?text=Annual+Day'">
+            <div class="gallery-caption">Annual Day Celebration 2023</div>
+        </div>
+        
+        <div class="gallery-item" data-category="events">
+            <img src="{{ url_for('static', filename='images/school/event2.jpg') }}" 
+                 alt="School Event"
+                 onerror="this.src='https://via.placeholder.com/400x300?text=Science+Exhibition'">
+            <div class="gallery-caption">Science Exhibition</div>
+        </div>
+        
+        <!-- Sports Images -->
+        <div class="gallery-item" data-category="sports">
+            <img src="{{ url_for('static', filename='images/school/sports.jpeg') }}" 
+                 alt="Sports Day"
+                 onerror="this.src='https://via.placeholder.com/400x300?text=Sports+Day'">
+            <div class="gallery-caption">Annual Sports Day</div>
+        </div>
+        
+        <div class="gallery-item" data-category="sports">
+            <img src="{{ url_for('static', filename='images/school/sports.jpeg') }}" 
+                 alt="Cricket Match"
+                 onerror="this.src='https://via.placeholder.com/400x300?text=Cricket+Match'">
+            <div class="gallery-caption">Inter-school Cricket Tournament</div>
+        </div>
+        
+        <!-- Class Images -->
+        <div class="gallery-item" data-category="classes">
+            <img src="{{ url_for('static', filename='images/school/students.jpeg') }}" 
+                 alt="Classroom"
+                 onerror="this.src='https://via.placeholder.com/400x300?text=Classroom'">
+            <div class="gallery-caption">Modern Classrooms</div>
+        </div>
+        
+        <div class="gallery-item" data-category="classes">
+            <img src="{{ url_for('static', filename='images/school/students.jpeg') }}" 
+                 alt="Computer Class"
+                 onerror="this.src='https://via.placeholder.com/400x300?text=Computer+Class'">
+            <div class="gallery-caption">Computer Lab Session</div>
+        </div>
+        
+        <!-- Facilities Images -->
+        <div class="gallery-item" data-category="facilities">
+            <img src="{{ url_for('static', filename='images/school/library.jpg') }}" 
+                 alt="Library"
+                 onerror="this.src='https://via.placeholder.com/400x300?text=Library'">
+            <div class="gallery-caption">School Library</div>
+        </div>
+        
+        <div class="gallery-item" data-category="facilities">
+            <img src="{{ url_for('static', filename='images/school/lab.jpg') }}" 
+                 alt="Science Lab"
+                 onerror="this.src='https://via.placeholder.com/400x300?text=Science+Lab'">
+            <div class="gallery-caption">Science Laboratory</div>
+        </div>
+        
+        <div class="gallery-item" data-category="facilities">
+            <img src="{{ url_for('static', filename='images/school/playground.jpg') }}" 
+                 alt="Playground"
+                 onerror="this.src='https://via.placeholder.com/400x300?text=Playground'">
+            <div class="gallery-caption">School Playground</div>
+        </div>
+        
+        <div class="gallery-item" data-category="facilities">
+            <img src="{{ url_for('static', filename='images/school/cafeteria.jpg') }}" 
+                 alt="Cafeteria"
+                 onerror="this.src='https://via.placeholder.com/400x300?text=Cafeteria'">
+            <div class="gallery-caption">School Cafeteria</div>
+        </div>
+    </div>
+</div>
+
+<script>
+function filterGallery(category) {
+    const items = document.querySelectorAll('.gallery-item');
+    const buttons = document.querySelectorAll('.btn');
+    
+    // Update button styles
+    buttons.forEach(btn => {
+        if(btn.textContent.toLowerCase().includes(category)) {
+            btn.classList.add('btn-primary');
+            btn.classList.remove('btn-outline');
+        } else {
+            btn.classList.remove('btn-primary');
+            btn.classList.add('btn-outline');
+        }
+    });
+    
+    // Filter items
+    items.forEach(item => {
+        if(category === 'all' || item.dataset.category === category) {
+            item.style.display = 'block';
+        } else {
+            item.style.display = 'none';
+        }
+    });
+}
+</script>
+{% endblock %}

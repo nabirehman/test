@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}City School{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* School-specific styles */
+        .school-nav {
+            background: linear-gradient(135deg, #2c3e50, #3498db) !important;
+        }
+        .school-nav a {
+            color: white !important;
+        }
+        .school-nav .logo a {
+            color: white !important;
+            font-size: 1.8rem;
+        }
+        .school-footer {
+            background: #2c3e50 !important;
+        }
+    </style>
+</head>
+<body>
+    <!-- School Navigation -->
+    <nav class="navbar school-nav">
+        <div class="container">
+            <div class="logo">
+                <a href="{{ url_for('school_home') }}">City School</a>
+            </div>
+            
+            <ul class="nav-links">
+                <li><a href="{{ url_for('school_home') }}">Home</a></li>
+                <li><a href="{{ url_for('school_about') }}">About</a></li>
+                <li><a href="{{ url_for('school_services') }}">Academics</a></li>
+                <li><a href="{{ url_for('school_facilities') }}">Facilities</a></li>
+                <li><a href="{{ url_for('school_gallery') }}">Gallery</a></li>
+                <li><a href="{{ url_for('school_contact') }}">Contact</a></li>
+            </ul>
+            
+            <div>
+                {% if session.school_user %}
+                    <span style="color: white; margin-right: 1rem;">Welcome, {{ session.school_user }}</span>
+                    <a href="{{ url_for('school_logout') }}" class="btn-login" style="background: #e74c3c;">Logout</a>
+                {% else %}
+                    <a href="{{ url_for('school_login') }}" class="btn-login" style="background: #e74c3c;">Login</a>
+                {% endif %}
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+    <!-- School Footer -->
+    <footer class="footer school-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>City School</h3>
+                    <p>Empowering Young Minds Since 1995</p>
+                    <p>📍 123 Education Road, City</p>
+                    <p>📞 +92 XXX XXXXXXX</p>
+                    <p>✉️ school@email.com</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="{{ url_for('school_about') }}">About Us</a></li>
+                        <li><a href="{{ url_for('school_services') }}">Academics</a></li>
+                        <li><a href="{{ url_for('school_facilities') }}">Facilities</a></li>
+                        <li><a href="{{ url_for('school_contact') }}">Contact</a></li>
+                        <li><a href="{{ url_for('school_gallery') }}">Gallery</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                    <p style="margin-top: 1rem;">📧 admissions@cityschool.edu</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 City School. All rights reserved. | Developed by Nabi Rahman (SU-23-01-002-050)</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/school.js') }}"></script>
+</body>
+</html>

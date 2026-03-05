@@ -1,0 +1,116 @@
+{% extends "school/base.html" %}
+
+{% block title %}Academics - City School{% endblock %}
+
+{% block content %}
+<div class="container">
+    <h1 class="text-center fade-in" style="margin: 2rem 0;">Academics</h1>
+    
+    <!-- Classes Offered -->
+    <section class="slide-bottom">
+        <h2 class="text-center">Classes Offered</h2>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1rem; margin: 2rem 0;">
+            {% for class in ['Nursery', 'KG', 'Class 1', 'Class 2', 'Class 3', 'Class 4', 'Class 5', 'Class 6', 'Class 7', 'Class 8', 'Class 9', 'Class 10'] %}
+            <div style="background: white; padding: 1rem; border-radius: 8px; box-shadow: var(--shadow); text-align: center;">
+                <h3 style="color: var(--primary-color);">{{ class }}</h3>
+            </div>
+            {% endfor %}
+        </div>
+    </section>
+    
+    <!-- Subjects Taught -->
+    <section style="margin: 3rem 0;">
+        <h2 class="text-center">Subjects Taught</h2>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; margin: 2rem 0;">
+            <div style="background: var(--light-color); padding: 1.5rem; border-radius: 8px;">
+                <h3 style="color: var(--primary-color);">📚 Languages</h3>
+                <ul>
+                    <li>English</li>
+                    <li>Urdu</li>
+                    <li>Arabic</li>
+                </ul>
+            </div>
+            
+            <div style="background: var(--light-color); padding: 1.5rem; border-radius: 8px;">
+                <h3 style="color: var(--primary-color);">🧮 Sciences</h3>
+                <ul>
+                    <li>Mathematics</li>
+                    <li>Physics</li>
+                    <li>Chemistry</li>
+                    <li>Biology</li>
+                    <li>Computer Science</li>
+                </ul>
+            </div>
+            
+            <div style="background: var(--light-color); padding: 1.5rem; border-radius: 8px;">
+                <h3 style="color: var(--primary-color);">🌍 Social Studies</h3>
+                <ul>
+                    <li>History</li>
+                    <li>Geography</li>
+                    <li>Islamic Studies</li>
+                    <li>Pakistan Studies</li>
+                </ul>
+            </div>
+            
+            <div style="background: var(--light-color); padding: 1.5rem; border-radius: 8px;">
+                <h3 style="color: var(--primary-color);">🎨 Arts & Skills</h3>
+                <ul>
+                    <li>Art & Drawing</li>
+                    <li>Music</li>
+                    <li>Physical Education</li>
+                    <li>Home Economics</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Co-curricular Activities -->
+    <section style="margin: 3rem 0;">
+        <h2 class="text-center">Co-curricular Activities</h2>
+        <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; margin: 2rem 0;">
+            <div style="text-align: center;">
+                <i class="fas fa-futbol" style="font-size: 3rem; color: var(--primary-color);"></i>
+                <h4>Sports</h4>
+                <p>Cricket, Football, Basketball</p>
+            </div>
+            <div style="text-align: center;">
+                <i class="fas fa-paint-brush" style="font-size: 3rem; color: var(--primary-color);"></i>
+                <h4>Art Club</h4>
+                <p>Painting, Calligraphy</p>
+            </div>
+            <div style="text-align: center;">
+                <i class="fas fa-microphone" style="font-size: 3rem; color: var(--primary-color);"></i>
+                <h4>Debate Club</h4>
+                <p>Public Speaking, Debates</p>
+            </div>
+            <div style="text-align: center;">
+                <i class="fas fa-music" style="font-size: 3rem; color: var(--primary-color);"></i>
+                <h4>Music Society</h4>
+                <p>Vocal, Instruments</p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Facilities -->
+    <section style="margin: 3rem 0;">
+        <h2 class="text-center">Academic Facilities</h2>
+        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem;">
+            <div class="feature-card">
+                <i class="fas fa-flask" style="font-size: 2rem; color: var(--primary-color);"></i>
+                <h3>Science Labs</h3>
+                <p>Fully equipped Physics, Chemistry, and Biology labs</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-laptop" style="font-size: 2rem; color: var(--primary-color);"></i>
+                <h3>Computer Labs</h3>
+                <p>2 computer labs with 50+ computers</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-book" style="font-size: 2rem; color: var(--primary-color);"></i>
+                <h3>Library</h3>
+                <p>10,000+ books, journals, and digital resources</p>
+            </div>
+        </div>
+    </section>
+</div>
+{% endblock %}

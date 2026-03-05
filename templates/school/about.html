@@ -1,0 +1,92 @@
+{% extends "school/base.html" %}
+
+{% block title %}About City School{% endblock %}
+
+{% block content %}
+<div class="container">
+    <h1 class="text-center fade-in" style="margin: 2rem 0;">About City School</h1>
+    
+    <!-- School History -->
+    <div class="slide-left" style="background: white; padding: 2rem; border-radius: 8px; box-shadow: var(--shadow); margin-bottom: 2rem;">
+        <h2 style="color: var(--primary-color);">Our History</h2>
+        <p style="font-size: 1.1rem; line-height: 1.8;">Founded in 1995, City School has been at the forefront of providing quality education for over 25 years. What started as a small school with just 50 students has now grown into one of the most respected educational institutions in the region, with over 1000 students and 50 dedicated teachers.</p>
+    </div>
+    
+    <!-- Vision & Mission -->
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-bottom: 2rem;">
+        <div class="slide-bottom" style="background: white; padding: 2rem; border-radius: 8px; box-shadow: var(--shadow);">
+            <h2 style="color: var(--primary-color);">Our Vision</h2>
+            <p>To be a center of excellence in education that nurtures future leaders and responsible citizens who will contribute positively to society.</p>
+        </div>
+        
+        <div class="slide-bottom" style="background: white; padding: 2rem; border-radius: 8px; box-shadow: var(--shadow);">
+            <h2 style="color: var(--primary-color);">Our Mission</h2>
+            <p>To provide holistic education that develops students' intellectual, social, emotional, and physical abilities through innovative teaching methods and a supportive learning environment.</p>
+        </div>
+    </div>
+    
+    <!-- Principal's Message -->
+    <div class="slide-right" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 2rem; border-radius: 8px; box-shadow: var(--shadow); margin-bottom: 2rem;">
+        <h2>Principal's Message</h2>
+        <div style="display: flex; gap: 2rem; align-items: center;">
+            <!-- 🔹 Place principal image here -->
+            <img src="{{ url_for('static', filename='images/school/principal.jjpeg') }}" 
+                 alt="Principal"
+                 style="width: 150px; height: 150px; border-radius: 50%; border: 3px solid white;"
+                 onerror="this.src='https://via.placeholder.com/150?text=Principal'">
+            <div>
+                <p style="font-size: 1.1rem; font-style: italic;">"At City School, we believe in nurturing not just academic excellence but also character, creativity, and compassion. Our dedicated team works tirelessly to create an environment where every student can discover their potential and thrive."</p>
+                <p style="margin-top: 1rem;"><strong>- Dr. Sarah Ahmed</strong></p>
+                <p>Principal, City School</p>
+            </div>
+        </div>
+    </div>
+    
+    <!-- School Achievements -->
+    <h2 class="text-center" style="margin: 2rem 0;">Our Achievements</h2>
+    <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-bottom: 2rem;">
+        <div class="slide-bottom" style="background: white; padding: 1.5rem; border-radius: 8px; box-shadow: var(--shadow); text-align: center;">
+            <i class="fas fa-trophy" style="font-size: 3rem; color: gold; margin-bottom: 1rem;"></i>
+            <h3>Best School Award</h3>
+            <p>Received "Best School Award" from Education Board 3 times</p>
+        </div>
+        
+        <div class="slide-bottom" style="background: white; padding: 1.5rem; border-radius: 8px; box-shadow: var(--shadow); text-align: center;">
+            <i class="fas fa-medal" style="font-size: 3rem; color: silver; margin-bottom: 1rem;"></i>
+            <h3>100% Results</h3>
+            <p>Consistently achieving 100% pass rate in board examinations</p>
+        </div>
+        
+        <div class="slide-bottom" style="background: white; padding: 1.5rem; border-radius: 8px; box-shadow: var(--shadow); text-align: center;">
+            <i class="fas fa-star" style="font-size: 3rem; color: #ffd700; margin-bottom: 1rem;"></i>
+            <h3>Sports Champions</h3>
+            <p>Winners of Inter-school Sports Tournament 5 years in a row</p>
+        </div>
+    </div>
+    
+    <!-- Staff and Students -->
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-bottom: 2rem;">
+        <div class="slide-left" style="background: var(--light-color); padding: 2rem; border-radius: 8px;">
+            <h3>Our Staff</h3>
+            <ul style="list-style: none; padding: 0;">
+                <li>👨‍🏫 50+ Qualified Teachers</li>
+                <li>👩‍🔬 10 Lab Assistants</li>
+                <li>📚 5 Librarians</li>
+                <li>🏃 8 Sports Coaches</li>
+                <li>👥 20 Administrative Staff</li>
+            </ul>
+        </div>
+        
+        <div class="slide-right" style="background: var(--light-color); padding: 2rem; border-radius: 8px;">
+            <h3>Student Body</h3>
+            <ul style="list-style: none; padding: 0;">
+                <li>👧 500+ Girls</li>
+                <li>👦 500+ Boys</li>
+                <li>📖 15+ Nationalities</li>
+                <li>🏆 50+ Student Clubs</li>
+                <li>🎓 95% College Acceptance Rate</li>
+            </ul>
+        </div>
+    </div>
+</div>
+{% endblock %}
